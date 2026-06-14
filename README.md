@@ -1,40 +1,22 @@
 # College Event Management System
 
-A simple Core Java project that demonstrates Object-Oriented Programming concepts and CRUD operations using arrays.
+A console-based Java application to manage college events.
 
 ## Features
+- Add Event
+- Search Event
+- Update Event
+- Delete Event
+- Display All Events
 
-* Add Event
-* Display All Events
-* Search Event by ID
-* Update Event Details
-* Delete Event
+## Technologies Used
+- Java
+- OOP Concepts
+- Arrays
 
-## Concepts Used
+## Project Structure
 
-* Classes & Objects
-* Constructors
-* Encapsulation
-* Getters and Setters
-* Arrays
-* CRUD Operations
-
-## Technologies
-
-* Java
-* OOP
-* Arrays
-
-## Sample Events
-
-* Tech Fest
-* Cultural Night
-* Hackathon
-
-## Future Improvements
-
-* Menu Driven Program
-* Scanner Input
-* ArrayList Implementation
-* File Handling
-* Database Integration
+src/
+├── Event.java
+├── EventManager.java
+└── EventManagementSystem.java
